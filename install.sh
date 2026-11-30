@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# AI ile yazıldı (Claude, Anthropic)
+# Written with AI (Claude, Anthropic)
 #
 # VF Macro Backport - local installer
 #
